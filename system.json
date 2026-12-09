@@ -1,8 +1,8 @@
 {
   "id": "zed00",
-  "title": "Zed-00 \u2014 A Colony Survival Campaign",
+  "title": "Zed-00 — A Colony Survival Campaign",
   "description": "A Stars Without Number homebrew for colony survival on a sealed world. Custom Strain, Exposure, gear modification and colony management.",
-  "version": "1.30.0",
+  "version": "1.33.0",
   "authors": [
     {
       "name": "Jake"
@@ -250,6 +250,12 @@
       "label": "Structures",
       "system": "zed00",
       "type": "Actor"
+    },
+    {
+      "name": "scenes",
+      "label": "Placeables",
+      "system": "zed00",
+      "type": "Scene"
     }
   ],
   "packFolders": [
@@ -289,7 +295,8 @@
         "tables",
         "weather",
         "rules",
-        "structures"
+        "structures",
+        "scenes"
       ]
     }
   ],
