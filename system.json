@@ -2,7 +2,7 @@
   "id": "zed00",
   "title": "Zed-00 — A Colony Survival Campaign",
   "description": "A Stars Without Number homebrew for colony survival on a sealed world. Custom Strain, Exposure, gear modification and colony management.",
-  "version": "1.36.0",
+  "version": "2.0.1",
   "authors": [
     {
       "name": "Jake"
@@ -243,13 +243,31 @@
       "name": "afflictions",
       "label": "Injuries & Diseases",
       "system": "zed00",
-      "type": "JournalEntry"
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "rules",
       "label": "Rules",
       "system": "zed00",
-      "type": "JournalEntry"
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "gm-rules",
+      "label": "Rules — GM",
+      "system": "zed00",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "structures",
@@ -302,6 +320,7 @@
         "weather",
         "afflictions",
         "rules",
+        "gm-rules",
         "structures",
         "scenes"
       ]
